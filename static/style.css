@@ -1,0 +1,85 @@
+body {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg, #0ea5e9, #22c55e);
+}
+
+/* TARJETAS */
+.product-card {
+    border-radius: 15px;
+    background: #acc2e7;
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 15px 40px rgba(0,0,0,0.8);
+}
+
+/* DASHBOARD */
+.stat-card {
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+    color: white;
+    border-radius: 15px;
+}
+
+/* INPUT BUSCADOR */
+input {
+    background: #78b0fd !important;
+    color: white !important;
+    border: none !important;
+}
+
+/* BOTONES */
+.btn-success {
+    background: linear-gradient(50deg, #22c55e, #16a34a);
+}
+
+.btn-warning {
+    background: #facc15;
+    color: black;
+    font-weight: bold;
+    border: none;
+}
+.btn-danger {
+    background: linear-gradient(45deg, #ef4444, #dc2626);
+}
+.product-card {
+    border-radius: 18px;
+    background: #85a8df;
+    padding: 15px;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.9);
+}
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+.product-card {
+    background: linear-gradient(145deg, #c2a8fb, #0f172a);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+.row {
+    margin-top: 10px;
+}
+.badge {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    opacity: 0.9;
+}
+* {
+    transition: all 0.2s ease-in-out;
+}
